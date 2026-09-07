@@ -76,5 +76,6 @@
 	},
 	"[json]": {
 		"editor.defaultFormatter": "biomejs.biome"
-	}
+	},
+	"workbench.iconTheme": "material-icon-theme"
 }

@@ -1,5 +1,3 @@
-tap "homebrew/bundle"
-
 # CLI tools
 brew "tmux"
 brew "vim"
