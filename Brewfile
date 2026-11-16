@@ -19,6 +19,7 @@ brew "zoxide"
 brew "fnm"
 brew "pnpm"
 brew "biome"
+brew "uv"
 brew "wget"
 brew "htop"
 

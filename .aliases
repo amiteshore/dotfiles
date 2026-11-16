@@ -55,3 +55,5 @@ alias pj='vim package.json'
 # =============== Temporary =============== #
 
 alias rmx='rm -rf .expo android ios node_modules'
+alias sshgh='ssh -i ~/.ssh/id_ed25519 ubuntu@3.110.122.13'
+alias sshhz='ssh -i ~/.ssh/id_ed25519 ubuntu@15.206.212.121'

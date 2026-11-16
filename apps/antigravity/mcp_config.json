@@ -1,11 +1,37 @@
 {
 	"mcpServers": {
-		"studyswap": {
+		"rk": {
 			"command": "uvx",
 			"args": ["mcp-openapi-proxy"],
 			"env": {
-				"OPENAPI_SPEC_URL": "https://api.studyswap.online/openapi",
-				"SERVER_URL_OVERRIDE": "https://api.studyswap.online"
+				"OPENAPI_SPEC_URL": "https://rkclinic.launchx100.com/openapi.json",
+				"SERVER_URL_OVERRIDE": "https://rkclinic.launchx100.com"
+			}
+		}
+	},
+	"_disabledMcpServers": {	
+		"rk": {
+			"command": "uvx",
+			"args": ["mcp-openapi-proxy"],
+			"env": {
+				"OPENAPI_SPEC_URL": "https://rkclinic.launchx100.com/openapi.json",
+				"SERVER_URL_OVERRIDE": "https://rkclinic.launchx100.com"
+			}
+		},	
+		"parentscare": {
+			"command": "uvx",
+			"args": ["mcp-openapi-proxy"],
+			"env": {
+				"OPENAPI_SPEC_URL": "https://api.parentscareai.com/openapi",
+				"SERVER_URL_OVERRIDE": "https://api.parentscareai.com"
+			}
+		},	
+		"axopay": {
+			"command": "uvx",
+			"args": ["mcp-openapi-proxy"],
+			"env": {
+				"OPENAPI_SPEC_URL": "http://subhodeeps-macbook-air.local:8000/openapi.json",
+				"SERVER_URL_OVERRIDE": "http://subhodeeps-macbook-air.local:8000"
 			}
 		},
 		"goldenhour": {
@@ -14,6 +40,14 @@
 			"env": {
 				"OPENAPI_SPEC_URL": "https://api.thegoldenhour.in/openapi.json",
 				"SERVER_URL_OVERRIDE": "https://api.thegoldenhour.in/"
+			}
+		},
+				"studyswap": {
+			"command": "uvx",
+			"args": ["mcp-openapi-proxy"],
+			"env": {
+				"OPENAPI_SPEC_URL": "https://api.studyswap.online/openapi",
+				"SERVER_URL_OVERRIDE": "https://api.studyswap.online"
 			}
 		}
 	}
