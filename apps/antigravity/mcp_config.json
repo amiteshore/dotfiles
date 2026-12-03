@@ -1,5 +1,6 @@
 {
-	"mcpServers": {
+	"mcpServers": {},
+	"_disabledMcpServers": {
 		"rk": {
 			"command": "uvx",
 			"args": ["mcp-openapi-proxy"],
@@ -7,17 +8,7 @@
 				"OPENAPI_SPEC_URL": "https://rkclinic.launchx100.com/openapi.json",
 				"SERVER_URL_OVERRIDE": "https://rkclinic.launchx100.com"
 			}
-		}
-	},
-	"_disabledMcpServers": {	
-		"rk": {
-			"command": "uvx",
-			"args": ["mcp-openapi-proxy"],
-			"env": {
-				"OPENAPI_SPEC_URL": "https://rkclinic.launchx100.com/openapi.json",
-				"SERVER_URL_OVERRIDE": "https://rkclinic.launchx100.com"
-			}
-		},	
+		},
 		"parentscare": {
 			"command": "uvx",
 			"args": ["mcp-openapi-proxy"],
@@ -25,7 +16,7 @@
 				"OPENAPI_SPEC_URL": "https://api.parentscareai.com/openapi",
 				"SERVER_URL_OVERRIDE": "https://api.parentscareai.com"
 			}
-		},	
+		},
 		"axopay": {
 			"command": "uvx",
 			"args": ["mcp-openapi-proxy"],
@@ -42,7 +33,7 @@
 				"SERVER_URL_OVERRIDE": "https://api.thegoldenhour.in/"
 			}
 		},
-				"studyswap": {
+		"studyswap": {
 			"command": "uvx",
 			"args": ["mcp-openapi-proxy"],
 			"env": {
